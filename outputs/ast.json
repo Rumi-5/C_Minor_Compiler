@@ -1,0 +1,609 @@
+{
+    "type": "Program",
+    "span": {
+        "file": "sample.cm",
+        "start": [
+            1,
+            1
+        ],
+        "end": [
+            17,
+            2
+        ]
+    },
+    "functions": [
+        {
+            "type": "Function",
+            "span": {
+                "file": "sample.cm",
+                "start": [
+                    1,
+                    1
+                ],
+                "end": [
+                    3,
+                    2
+                ]
+            },
+            "name": "add",
+            "return_type": "int",
+            "params": [
+                {
+                    "type": "Parameter",
+                    "span": {
+                        "file": "sample.cm",
+                        "start": [
+                            1,
+                            9
+                        ],
+                        "end": [
+                            1,
+                            14
+                        ]
+                    },
+                    "name": "a",
+                    "data_type": "int"
+                },
+                {
+                    "type": "Parameter",
+                    "span": {
+                        "file": "sample.cm",
+                        "start": [
+                            1,
+                            16
+                        ],
+                        "end": [
+                            1,
+                            21
+                        ]
+                    },
+                    "name": "b",
+                    "data_type": "int"
+                }
+            ],
+            "body": {
+                "type": "Block",
+                "span": {
+                    "file": "sample.cm",
+                    "start": [
+                        1,
+                        23
+                    ],
+                    "end": [
+                        3,
+                        2
+                    ]
+                },
+                "items": [
+                    {
+                        "type": "Return",
+                        "span": {
+                            "file": "sample.cm",
+                            "start": [
+                                2,
+                                5
+                            ],
+                            "end": [
+                                2,
+                                18
+                            ]
+                        },
+                        "value": {
+                            "type": "BinaryExpression",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    2,
+                                    12
+                                ],
+                                "end": [
+                                    2,
+                                    17
+                                ]
+                            },
+                            "operator": "+",
+                            "left": {
+                                "type": "Identifier",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        2,
+                                        12
+                                    ],
+                                    "end": [
+                                        2,
+                                        13
+                                    ]
+                                },
+                                "name": "a"
+                            },
+                            "right": {
+                                "type": "Identifier",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        2,
+                                        16
+                                    ],
+                                    "end": [
+                                        2,
+                                        17
+                                    ]
+                                },
+                                "name": "b"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "Function",
+            "span": {
+                "file": "sample.cm",
+                "start": [
+                    5,
+                    1
+                ],
+                "end": [
+                    17,
+                    2
+                ]
+            },
+            "name": "main",
+            "return_type": "int",
+            "params": [],
+            "body": {
+                "type": "Block",
+                "span": {
+                    "file": "sample.cm",
+                    "start": [
+                        5,
+                        16
+                    ],
+                    "end": [
+                        17,
+                        2
+                    ]
+                },
+                "items": [
+                    {
+                        "type": "Declaration",
+                        "span": {
+                            "file": "sample.cm",
+                            "start": [
+                                6,
+                                5
+                            ],
+                            "end": [
+                                6,
+                                15
+                            ]
+                        },
+                        "name": "x",
+                        "value": {
+                            "type": "Number",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    6,
+                                    13
+                                ],
+                                "end": [
+                                    6,
+                                    14
+                                ]
+                            },
+                            "value": 0
+                        }
+                    },
+                    {
+                        "type": "For",
+                        "span": {
+                            "file": "sample.cm",
+                            "start": [
+                                8,
+                                5
+                            ],
+                            "end": [
+                                10,
+                                6
+                            ]
+                        },
+                        "init": {
+                            "type": "Declaration",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    8,
+                                    10
+                                ],
+                                "end": [
+                                    8,
+                                    20
+                                ]
+                            },
+                            "name": "i",
+                            "value": {
+                                "type": "Number",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        8,
+                                        18
+                                    ],
+                                    "end": [
+                                        8,
+                                        19
+                                    ]
+                                },
+                                "value": 0
+                            }
+                        },
+                        "condition": {
+                            "type": "BinaryExpression",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    8,
+                                    21
+                                ],
+                                "end": [
+                                    8,
+                                    26
+                                ]
+                            },
+                            "operator": "<",
+                            "left": {
+                                "type": "Identifier",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        8,
+                                        21
+                                    ],
+                                    "end": [
+                                        8,
+                                        22
+                                    ]
+                                },
+                                "name": "i"
+                            },
+                            "right": {
+                                "type": "Number",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        8,
+                                        25
+                                    ],
+                                    "end": [
+                                        8,
+                                        26
+                                    ]
+                                },
+                                "value": 5
+                            }
+                        },
+                        "update": {
+                            "type": "Assignment",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    8,
+                                    28
+                                ],
+                                "end": [
+                                    8,
+                                    37
+                                ]
+                            },
+                            "operator": "=",
+                            "left": {
+                                "type": "Identifier",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        8,
+                                        28
+                                    ],
+                                    "end": [
+                                        8,
+                                        29
+                                    ]
+                                },
+                                "name": "i"
+                            },
+                            "right": {
+                                "type": "BinaryExpression",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        8,
+                                        32
+                                    ],
+                                    "end": [
+                                        8,
+                                        37
+                                    ]
+                                },
+                                "operator": "+",
+                                "left": {
+                                    "type": "Identifier",
+                                    "span": {
+                                        "file": "sample.cm",
+                                        "start": [
+                                            8,
+                                            32
+                                        ],
+                                        "end": [
+                                            8,
+                                            33
+                                        ]
+                                    },
+                                    "name": "i"
+                                },
+                                "right": {
+                                    "type": "Number",
+                                    "span": {
+                                        "file": "sample.cm",
+                                        "start": [
+                                            8,
+                                            36
+                                        ],
+                                        "end": [
+                                            8,
+                                            37
+                                        ]
+                                    },
+                                    "value": 1
+                                }
+                            }
+                        },
+                        "body": {
+                            "type": "Block",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    8,
+                                    39
+                                ],
+                                "end": [
+                                    10,
+                                    6
+                                ]
+                            },
+                            "items": [
+                                {
+                                    "type": "ExpressionStatement",
+                                    "span": {
+                                        "file": "sample.cm",
+                                        "start": [
+                                            9,
+                                            9
+                                        ],
+                                        "end": [
+                                            9,
+                                            23
+                                        ]
+                                    },
+                                    "value": {
+                                        "type": "Assignment",
+                                        "span": {
+                                            "file": "sample.cm",
+                                            "start": [
+                                                9,
+                                                9
+                                            ],
+                                            "end": [
+                                                9,
+                                                22
+                                            ]
+                                        },
+                                        "operator": "=",
+                                        "left": {
+                                            "type": "Identifier",
+                                            "span": {
+                                                "file": "sample.cm",
+                                                "start": [
+                                                    9,
+                                                    9
+                                                ],
+                                                "end": [
+                                                    9,
+                                                    10
+                                                ]
+                                            },
+                                            "name": "x"
+                                        },
+                                        "right": {
+                                            "type": "Call",
+                                            "span": {
+                                                "file": "sample.cm",
+                                                "start": [
+                                                    9,
+                                                    13
+                                                ],
+                                                "end": [
+                                                    9,
+                                                    22
+                                                ]
+                                            },
+                                            "name": "add",
+                                            "arguments": [
+                                                {
+                                                    "type": "Identifier",
+                                                    "span": {
+                                                        "file": "sample.cm",
+                                                        "start": [
+                                                            9,
+                                                            17
+                                                        ],
+                                                        "end": [
+                                                            9,
+                                                            18
+                                                        ]
+                                                    },
+                                                    "name": "x"
+                                                },
+                                                {
+                                                    "type": "Identifier",
+                                                    "span": {
+                                                        "file": "sample.cm",
+                                                        "start": [
+                                                            9,
+                                                            20
+                                                        ],
+                                                        "end": [
+                                                            9,
+                                                            21
+                                                        ]
+                                                    },
+                                                    "name": "i"
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "If",
+                        "span": {
+                            "file": "sample.cm",
+                            "start": [
+                                12,
+                                5
+                            ],
+                            "end": [
+                                14,
+                                6
+                            ]
+                        },
+                        "condition": {
+                            "type": "BinaryExpression",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    12,
+                                    9
+                                ],
+                                "end": [
+                                    12,
+                                    16
+                                ]
+                            },
+                            "operator": "==",
+                            "left": {
+                                "type": "Identifier",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        12,
+                                        9
+                                    ],
+                                    "end": [
+                                        12,
+                                        10
+                                    ]
+                                },
+                                "name": "x"
+                            },
+                            "right": {
+                                "type": "Number",
+                                "span": {
+                                    "file": "sample.cm",
+                                    "start": [
+                                        12,
+                                        14
+                                    ],
+                                    "end": [
+                                        12,
+                                        16
+                                    ]
+                                },
+                                "value": 10
+                            }
+                        },
+                        "body": {
+                            "type": "Block",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    12,
+                                    18
+                                ],
+                                "end": [
+                                    14,
+                                    6
+                                ]
+                            },
+                            "items": [
+                                {
+                                    "type": "Return",
+                                    "span": {
+                                        "file": "sample.cm",
+                                        "start": [
+                                            13,
+                                            9
+                                        ],
+                                        "end": [
+                                            13,
+                                            18
+                                        ]
+                                    },
+                                    "value": {
+                                        "type": "Number",
+                                        "span": {
+                                            "file": "sample.cm",
+                                            "start": [
+                                                13,
+                                                16
+                                            ],
+                                            "end": [
+                                                13,
+                                                17
+                                            ]
+                                        },
+                                        "value": 0
+                                    }
+                                }
+                            ]
+                        },
+                        "alternative": null
+                    },
+                    {
+                        "type": "Return",
+                        "span": {
+                            "file": "sample.cm",
+                            "start": [
+                                16,
+                                5
+                            ],
+                            "end": [
+                                16,
+                                14
+                            ]
+                        },
+                        "value": {
+                            "type": "Number",
+                            "span": {
+                                "file": "sample.cm",
+                                "start": [
+                                    16,
+                                    12
+                                ],
+                                "end": [
+                                    16,
+                                    13
+                                ]
+                            },
+                            "value": 1
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

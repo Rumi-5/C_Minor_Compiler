@@ -1,0 +1,45 @@
+Variable: PASS
+Arithmetic: PASS
+If Else: PASS
+While Loop: PASS
+For Loop: PASS
+Function Call: PASS
+Comment: PASS
+
+Total Passed: 7/7
+Missing semicolon: PASS
+Invalid integer: PASS
+Leading zero: PASS
+Integer overflow: PASS
+Invalid operator: PASS
+Preprocessor: PASS
+Unclosed comment: PASS
+Missing brace: PASS
+Unsupported type: PASS
+Invalid character: PASS
+
+Total Passed: 10/10
+Maximum integer: PASS
+Six parameters: PASS
+64 local variables: PASS
+16 nested blocks: PASS
+16 nested expressions: PASS
+Recursion: PASS
+Function prototype: PASS
+Logical operators: PASS
+32 functions: PASS
+4000 tokens: PASS
+32 KiB input: PASS
+2048 character line: PASS
+
+Total Passed: 12/12
+Operator precedence: PASS
+Parentheses: PASS
+Assignment: PASS
+Unary operator: PASS
+Empty for loop: PASS
+Void function: PASS
+Comment separation: PASS
+Line tracking: PASS
+
+Total Passed: 8/8

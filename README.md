@@ -1,0 +1,50 @@
+# C Minor Compiler
+
+## Member 1 – Compiler Frontend
+
+### Responsibilities
+- Environment and toolchain setup
+- Lexical analysis and token generation
+- Syntax analysis and AST construction
+- Frontend error detection
+- Frontend testing
+
+### Technologies
+- Python
+- Ubuntu (WSL)
+- LLVM
+- GCC
+- Visual Studio Code
+
+### Project Files
+
+- `lexer.py` – Lexical analyzer
+- `parser.py` – Syntax analyzer and AST generator
+- `sample.cm` – Sample C Minor program
+- `test_frontend.py` – Positive tests
+- `test_negative.py` – Negative tests
+- `test_boundary.py` – Boundary tests
+- `test_grammar.py` – Grammar and AST tests
+- `outputs/` – Tokens, AST and test results
+
+### Test Results
+
+| Test Category | Passed |
+|---|---:|
+| Positive | 7/7 |
+| Negative | 10/10 |
+| Boundary | 12/12 |
+| Grammar and AST | 8/8 |
+| Total | 37/37 |
+
+### Integration
+
+The `tokenize()` function generates tokens. The `Parser(tokens).parse()` function produces the AST for semantic analysis.
+
+### Status
+
+Initial frontend implementation and testing are complete. Full requirement verification, robustness testing and integration with semantic analysis and backend components remain pending.
+
+### AI Assistance
+
+ChatGPT was used to assist with environment setup, implementation, debugging, testing and documentation. The team must review and understand the implementation and follow the course academic integrity policy.
