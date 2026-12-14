@@ -1,4 +1,4 @@
-
+﻿
 name: C-Minor Linux Backend Test
 
 on:
@@ -39,6 +39,11 @@ jobs:
         run: |
           python3 compiler.py sample.cm -o sample.s
 
+      - name: Make assembly GNU-compatible
+        run: |
+          sed -i -E 's/^[[:space:]]*\.prefalign[[:space:]]+([0-9]+)/.p2align \1/' sample.s
+          sed -i '/^[[:space:]]*\.addrsig/d' sample.s
+
       - name: Assemble and link
         run: |
           gcc -c sample.s -o sample.o
@@ -63,3 +68,4 @@ jobs:
             sample.s
             sample.o
             sample
+
