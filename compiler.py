@@ -1,4 +1,5 @@
-
+from semantic import analyze, SemanticError
+from ir import IRGenerator
 import argparse
 import json
 import os
@@ -195,7 +196,11 @@ def compile_source(args):
 
     # Syntax analysis
     ast = Parser(tokens).parse()
+    # Semantic Analysis
+    analyze(ast)
 
+    # Generate Student IR
+    student_ir = IRGenerator().generate(ast)
     if args.dump_ast:
         print(json.dumps(ast, indent=4, ensure_ascii=False, default=str))
 
@@ -204,10 +209,9 @@ def compile_source(args):
         print(json.dumps(symbols, indent=4, ensure_ascii=False))
 
     if args.dump_ir:
-        raise RuntimeError(
-            "Student IR generation is not connected yet. "
-            "It requires the agreed Member 2 IR interface."
-        )
+        print("=== Intermediate Representation ===")
+        print(student_ir)
+        return 0
 
     if args.check:
         print("Source check successful.")
@@ -298,7 +302,7 @@ def main():
     try:
         return compile_source(args)
 
-    except (ValueError, RuntimeError, OSError) as error:
+    except (ValueError, RuntimeError, OSError, SemanticError) as error:
         print(f"cminorcc: error: {error}", file=sys.stderr)
         return 1
 
