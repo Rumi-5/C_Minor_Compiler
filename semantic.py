@@ -427,6 +427,3 @@ if __name__ == "__main__":
     except (SemanticError, ValueError) as error:
         print(error)
         raise SystemExit(1)
-
-
-
