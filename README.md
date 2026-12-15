@@ -48,3 +48,47 @@ Initial frontend implementation and testing are complete. Full requirement verif
 ### AI Assistance
 
 ChatGPT was used to assist with environment setup, implementation, debugging, testing and documentation. The team must review and understand the implementation and follow the course academic integrity policy.
+
+# Team Contributions
+
+## Member 2 – Parser & Semantic Analysis
+
+- Implemented syntax parsing and AST generation.
+- Developed semantic analysis and error detection.
+- Implemented symbol table management.
+- Developed Student Intermediate Representation (IR) generation.
+- Added support for functions, declarations, expressions, and control-flow statements.
+
+## Member 3 – LLVM Backend & Compiler Integration
+
+- Implemented LLVM IR generation from the AST.
+- Added arithmetic operations and comparison support.
+- Implemented function calls and recursion.
+- Added code generation for `if-else`, `while`, and `for` loops.
+- Implemented `break` and `continue` support.
+- Integrated compiler components through the command-line interface.
+- Integrated Clang for Linux x86-64 assembly generation.
+- Developed backend unit tests and Linux compilation validation.
+
+## Testing Results
+
+| Test Category | Passed |
+|---|---:|
+| Positive Tests | 7/7 |
+| Negative Tests | 10/10 |
+| Boundary Tests | 12/12 |
+| Grammar & AST Tests | 8/8 |
+| LLVM Backend Tests | 6/6 |
+| **Total** | **43/43** |
+
+### Backend Validation
+- LLVM IR generation
+- Assembly generation using Clang
+- Object file generation and ELF x86-64 validation
+- Linux executable validation
+- GitHub Actions workflow integration
+
+**Course:** Compiler Construction  
+**Institution:** Metropolitan University  
+**Department:** Computer Science & Engineering
+
