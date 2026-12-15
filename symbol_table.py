@@ -1,4 +1,3 @@
-
 class Symbol:
     def __init__(self, name, data_type, kind, symbol_id, span=None):
         self.name = name
@@ -146,5 +145,3 @@ class SymbolTable:
 
     def all_functions(self):
         return self.functions.values()
-
-    

@@ -1,0 +1,71 @@
+﻿
+name: C-Minor Linux Backend Test
+
+on:
+  push:
+    branches:
+      - member3-backend
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  linux-backend:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install compiler tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang gcc
+
+      - name: Check Python files
+        run: |
+          python3 -m py_compile lexer.py parser.py llvm_backend.py compiler.py
+
+      - name: Check source
+        run: |
+          python3 compiler.py sample.cm --check
+
+      - name: Generate LLVM IR
+        run: |
+          python3 compiler.py sample.cm --emit-backend-ir -o sample.ll
+
+      - name: Generate Linux assembly
+        run: |
+          python3 compiler.py sample.cm -o sample.s
+
+      - name: Make assembly GNU-compatible
+        run: |
+          sed -i -E 's/^[[:space:]]*\.prefalign[[:space:]]+([0-9]+)/.p2align \1/' sample.s
+          sed -i '/^[[:space:]]*\.addrsig/d' sample.s
+
+      - name: Assemble and link
+        run: |
+          gcc -c sample.s -o sample.o
+          gcc -no-pie sample.o -o sample
+
+      - name: Execute compiled program
+        run: |
+          set +e
+          ./sample
+          status=$?
+          set -e
+          echo "Program exit code: $status"
+          test "$status" -eq 0
+
+      - name: Upload compiler outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-backend-output
+          path: |
+            sample.ll
+            sample.s
+            sample.o
+            sample
+
